@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AA Service UF – Länkar</title>
+<meta name="theme-color" content="#141414">
+<meta name="description" content="AA Service UF – mobil bilservice. Vi kommer till dig.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{--red:#D21F26;--ink:#141414;--paper:#FFFFFF;--muted:#BDBDBD}
   *{box-sizing:border-box}
   html,body{margin:0;background:var(--ink);color:var(--paper);font-family:'Jost',system-ui,sans-serif}
-  body{min-height:100vh;display:flex;justify-content:center;position:relative;overflow-x:hidden}
+  body{min-height:100vh;min-height:100dvh;display:flex;justify-content:center;position:relative;overflow-x:hidden}
   .stripes{position:absolute;top:0;right:0;width:130px;height:96px;pointer-events:none}
   .stripes span{position:absolute;top:0;height:100%}
   .s1{right:64px;width:34px;background:#FFFFFF;clip-path:polygon(55% 0,100% 0,45% 100%,0 100%)}
@@ -27,8 +30,9 @@
   .lead{font-size:24px;font-weight:600;line-height:1.2;margin:0}
   .lead em{font-style:normal;color:var(--red)}
   nav{display:flex;flex-direction:column;gap:14px}
-  .btn{display:flex;align-items:center;gap:16px;min-height:68px;padding:12px 20px 12px 12px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:19px;font-weight:600;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:transform .15s ease, background .15s ease;position:relative}
-  .btn:hover{transform:translateX(4px)}
+  .btn{display:flex;align-items:center;gap:16px;min-height:68px;padding:12px 20px 12px 12px;background:var(--paper);color:var(--ink);text-decoration:none;font-size:19px;font-weight:600;transition:transform .15s ease, background .15s ease;position:relative}
+  @media (hover:hover){.btn:hover{transform:translateX(4px)}}
+  .btn:active{transform:scale(.98)}
   .btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
   .btn .ic{flex:0 0 44px;height:44px;display:flex;align-items:center;justify-content:center;background:var(--red)}
   .btn .ic.dark{background:var(--ink)}
@@ -58,17 +62,17 @@
   <p class="lead">Vi kommer till dig – <em>hemma, på jobbet eller där du är.</em></p>
 
   <nav aria-label="Sociala medier">
-    <a class="btn" href="https://www.instagram.com/aaserviceuf" target="_blank" rel="noopener">
+    <a class="btn" href="https://www.instagram.com/aaserviceuf/">
       <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="#FFFFFF"/></svg></span>
       <span class="txt">Instagram<small>@aaserviceuf</small></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
-    <a class="btn" href="https://www.tiktok.com/@aaserviceuf" target="_blank" rel="opener">
+    <a class="btn" href="https://www.tiktok.com/@aaservice7">
       <span class="ic dark"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.6 2.4 4.4 5 4.6"/></svg></span>
       <span class="txt">TikTok<small>@aaservice7</small></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
-      <a class="btn" href="https://www.facebook.com/share/1Cs3mxuA9V/?mibextid=wwXIfr" target="_blank" rel="noopener">
+    <a class="btn" href="https://www.facebook.com/share/1Cs3mxuA9V/">
       <span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
       <span class="txt">Facebook<small>AA Service UF</small></span>
       <span class="arrow" aria-hidden="true">→</span>
